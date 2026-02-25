@@ -1,0 +1,30 @@
+Standard Template Library
+-------------------------
+
+1. pair (utility library)
+
+2. vector: initialization, push_back, front, back, iterator, for each, erase, insert, size, capacity, access element, swap, clear, empty
+
+3. list: push_front
+
+4. deque
+
+5. stack: push, top, pop, size, swap, empty
+
+6. queue: push, front, pop, size, swap, empty
+
+7. priority_queue: push, top, pop, size, empty 
+
+8. set: insert, find(), erase(iterator, element, (it1, it2)), count, lower_bound, upper_bound
+
+9. multiset: insert, erase
+
+10. unordered_set
+
+11. map: insert, find, empty, size, lower_bound, upper_bound
+
+12. multimap: equal_range
+
+13. unordered_map
+
+14. functions and algorithms: sort, accumulate, count, find, comperator, next_permutation, max_element, __builtin_popcount, reverse, pow
